@@ -1259,7 +1259,7 @@ async function sendMessage() {
     let resp;
 
     // Vercelにデプロイされている場合 → /api/chat を経由（APIキー不要）
-    if (window.location.hostname !== '' && window.location.hostname !== 'localhost' && !DIRECT_API_KEY) {
+   if (true) {
       const user = JSON.parse(localStorage.getItem('glos_user') || '{}');
       resp = await fetch('/api/chat', {
         method: 'POST',
